@@ -52,29 +52,6 @@ O DIO Agent funciona em qualquer harness compatível com o padrão `AGENTS.md`, 
   ▄▀▀      ▀▀▄
 ```
 
-### Passo a passo para rodar localmente
-
-1. Clone ou baixe este repositório e acesse a subpasta [`agente/`](agente/):
-
-```bash
-cd agente
-```
-
-2. Inicie o harness escolhido a partir dessa pasta:
-
-```bash
-# Com Google Antigravity CLI (utilizado neste projeto)
-agy
-
-# Ou com Hermes
-hermes
-```
-
-3. Inicie a conversa descrevendo um cenário de laboratório ou pedindo uma revisão de código em segurança defensiva.
-
-> [!IMPORTANT]
-> Abra o terminal e execute o harness **dentro da pasta [`agente/`](agente/)**, onde está localizado o arquivo [`AGENTS.md`](agente/AGENTS.md). Se o comando for executado na raiz do repositório ou em outro diretório, o harness não encontrará a persona, a base de conhecimento nem a skill `vulnerability-analysis`.
-
 ## Evidências dos Testes em Laboratório
 
 Todos os testes abaixo foram conduzidos exclusivamente sobre código próprio de laboratório e um cenário fictício de servidor de testes.
